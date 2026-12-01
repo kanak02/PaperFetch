@@ -1,0 +1,162 @@
+# ============================================================
+# PROJECT: Unified Open-Access Research Paper Downloader
+#
+# DEVELOPED BY:
+# Dr. Kanak Kalita
+#
+# VERSION: 1.0
+# DATE: December 2026
+#
+# DESCRIPTION:
+# An integrated Python-based research paper retrieval
+# system supporting multiple academic publishers and
+# open-access discovery through OpenAlex.
+#
+# COPYRIGHT:
+# Copyright (c) 2026 Dr. Kanak Kalita.
+# All rights reserved.
+# ============================================================
+
+CITATION KEY	DOI AS EXTRACTED	SOURCE CSV	TITLE
+Wang et al., 2023d	10.1016/j.conbuildmat.2023.130455	Cement and Concrete Composites.csv	Performance of recycled aggregate concrete with supplementary cementitious materials (fly ash, GBFS, silica fume, and metakaolin): Mechanical properties, pore structure, and water absorption
+Qureshi, Ali, & Ali, 2020	10.1016/j.conbuildmat.2020.120636	Cement and Concrete Composites.csv	Combined effects of supplementary cementitious materials (silica fume, GGBS, fly ash and rice husk ash) and steel fiber on the hardened properties of recycled aggregate concrete
+Liu et al., 2025a	10.1016/j.conbuildmat.2025.144194	Cement and Concrete Composites.csv	Multiscale mechanical properties evolution of recycled aggregate concrete exposed to marine environment: Role of metakaolin, silica fume and slag as supplementary cementitious materials
+Fernando et al., 2022	10.1617/s11527-022-02026-3	Cement and Concrete Composites.csv	Development of high strength recycled aggregate concrete-composite effects of fly ash, silica fume and rice husk ash as pozzolans
+Al-Naghi et al., 2026	10.1080/15440478.2026.2665749	Cement and Concrete Composites.csv	Synergistic Effects of Hybrid Fiber and Supplementary Cementitious Materials Reinforcement on the Strength and Durability of Silica Fume Based Recycled Aggregate Concrete
+Qin et al., 2022	10.1061/(ASCE)MT.1943-5533.0004393	Cement and Concrete Composites.csv	Shrinkage and Creep of Sustainable Self-Compacting Concrete with Recycled Concrete Aggregates, Fly Ash, Slag, and Silica Fume
+Guo et al., 2020	10.1016/j.conbuildmat.2019.117115	Cement and Concrete Composites.csv	Mechanical and durability properties of sustainable self-compacting concrete with recycled concrete aggregate and fly ash, slag and silica fume
+Al-Naghi et al., 2025a	10.1038/s41598-025-18138-z	Cement and Concrete Composites.csv	An innovative approach to enhancing the strength and durability of recycled aggregate concrete through fly ash-silica fume coating and rice husk ash supplementation
+Kumar et al., 2024b	10.1061/JMCEE7.MTENG-17547	Cement and Concrete Composites.csv	Strength and Durability Performance of Recycled Aggregate Structural Concrete with Silica Fume, Furnace Slag, and M-Fine
+Zhang et al., 2026d	10.1016/j.conbuildmat.2026.147275	Cement and Concrete Composites.csv	Optimization of pervious recycled aggregate concrete using waterborne epoxy resin and supplementary cementitious materials (SCMs): Experimental study and machine learning modelling
+Alamri et al., 2024	10.1016/j.heliyon.2024.e29014	Cement and Concrete Composites.csv	Enhancing the engineering characteristics of sustainable recycled aggregate concrete using fly ash, metakaolin and silica fume
+Al-Naghi et al., 2025b	10.1016/j.cscm.2025.e05457	Cement and Concrete Composites.csv	Durability and strength development of recycled aggregate concrete with binary, ternary, and multi-blended SCMs under hot-water curing
+Biswal and Dinakar, 2022	10.1061/(ASCE)HZ.2153-5515.0000687	Cement and Concrete Composites.csv	Influence of Metakaolin and Silica Fume on the Mechanical and Durability Performance of High-Strength Concrete Made with 100% Coarse Recycled Aggregate
+Li et al., 2025e	10.1016/j.jobe.2025.112099	Cement and Concrete Composites.csv	Coupling effect of silica fume and steel fiber on the mechanical properties and microstructures of alkali-activated slag recycled aggregate concrete
+Nandanam, Biswal, & Dinakar, 2021	10.1061/(ASCE)HZ.2153-5515.0000595	Cement and Concrete Composites.csv	Effect of Fly Ash, GGBS, and Metakaolin on Mechanical and Durability Properties of Self-Compacting Concrete Made with 100% Coarse Recycled Aggregate
+Irum and Shabbir, 2024	10.1016/j.jobe.2024.110148	Cement and Concrete Composites.csv	Performance of fly ash/GGBFS based geopolymer concrete with recycled fine and coarse aggregates at hot and ambient curing
+Ma et al., 2023	10.1016/j.jobe.2023.105917	Cement and Concrete Composites.csv	Natural and recycled aggregate concrete containing rice husk ash as replacement of cement: Mechanical properties, microstructure, strength model and statistical analysis
+Vo et al., 2020	10.1061/(ASCE)MT.1943-5533.0003420	Cement and Concrete Composites.csv	Effect of Fly Ash and Reactive MgO on the Engineering Properties and Durability of High-Performance Concrete Produced with Alkali-Activated Slag and Recycled Aggregate
+Shaikh, 2019	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Effects of SCMs and nano- and ultrafine-materials on mechanical properties and carbon footprint of recycled aggregate concretes
+Kumar et al., 2023	10.1080/14488353.2022.2083426	Cement and Concrete Composites.csv	Application of silica fume in high-volume fly ash self-compacting recycled aggregate concrete
+Tang et al., 2019	10.1016/j.cemconcomp.2019.103375	Cement and Concrete Composites.csv	Uniaxial compressive behaviors of fly ash/slag-based geopolymeric concrete with recycled aggregates
+Wang et al., 2023c	10.1016/j.conbuildmat.2023.131149	Cement and Concrete Composites.csv	Study on the durability of eco-friendly recycled aggregate concrete with supplementary cementitious materials: The combined action of compound salt solution of MgSO4, Na2SO4, and NaCl and dry-wet cycles
+Al, Khartabil, & Sabouni, 2023	10.3390/su15010109	Cement and Concrete Composites.csv	Evaluation of Thermal Conductivity of Sustainable Concrete Having Supplementary Cementitious Materials (SCMs) and Recycled Aggregate (RCA) Using Needle Probe Test
+Taha and Alnahhal, 2025	10.1016/j.istruc.2024.108058	Cement and Concrete Composites.csv	Synergistic effects of recycled concrete powder, GGBFS, and basalt fibers on mechanical and durability performance of recycled aggregate concrete
+Xu et al., 2021	10.1515/rams-2021-0050	Cement and Concrete Composites.csv	Experimental study on mechanical properties and microstructures of steel fiber-reinforced fly ash-metakaolin geopolymer-recycled concrete
+Xie et al., 2019b	10.1016/j.compositesb.2018.11.067	Cement and Concrete Composites.csv	Effects of combined usage of GGBS and fly ash on workability and mechanical properties of alkali activated geopolymer concrete with recycled aggregate
+Lai et al., 2026	10.1016/j.jobe.2026.115912	Cement and Concrete Composites.csv	Wet packing density-based design for improving passing ability and strength of recycled aggregate concrete
+Younis et al., 2020	10.1061/(ASCE)MT.1943-5533.0002999	Cement and Concrete Composites.csv	Performance of Seawater-Mixed Recycled-Aggregate Concrete
+Poon, Kou, & Lam, 2007	10.1617/s11527-006-9192-y	Cement and Concrete Composites.csv	Influence of recycled aggregate on slump and bleeding of fresh concrete
+Waqas et al., 2021	10.3390/ma14247790	Cement and Concrete Composites.csv	Influence of bentonite on mechanical and durability properties of high-calcium fly ash geopolymer concrete with natural and recycled aggregates
+El et al., 2023	10.1016/j.jobe.2023.107699	Cement and Concrete Composites.csv	Mechanical, durability and microstructural characterization of various types of outflows in the production of glass fiber-reinforced sustainable concrete
+Liu et al., 2024	10.1061/JMCEE7.MTENG-17621	Cement and Concrete Composites.csv	Fresh and Hardened Properties of Sustainable RSF-Reinforced Recycled Aggregate SCC
+Tüfekçi and Çakır, 2017	10.1007/s40999-017-0167-x	Cement and Concrete Composites.csv	An Investigation on Mechanical and Physical Properties of Recycled Coarse Aggregate (RCA) Concrete with GGBFS
+Habeeb et al., 2022	10.1016/j.matpr.2022.02.389	Cement and Concrete Composites.csv	Behaviour of sustainable slag enriched concrete: Effect of fully replacement of natural coarse aggregate with construction waste
+Pal, Ahmed, & Mangalathu, 2024	10.1016/j.conbuildmat.2024.135369	Cement and Concrete Composites.csv	Data-driven machine learning approaches for predicting slump of fiber-reinforced concrete containing waste rubber and recycled aggregate
+Al et al., 2026	10.3390/jcs10030144	Cement and Concrete Composites.csv	Optimized Machine Learning Models for Predicting Compressive, Tensile, and Flexural Strengths of Multi-Fiber Recycled Aggregate Concrete
+Li et al., 2023	10.1016/j.conbuildmat.2023.131417	Cement and Concrete Composites.csv	Effect of silica fume content on the mechanical strengths, compressive stress–strain behavior and microstructures of geopolymeric recycled aggregate concrete
+Chauhan et al., 2024	10.1016/j.conbuildmat.2024.136615	Cement and Concrete Composites.csv	Strength and durability performance of acid-mechanically treated recycled aggregate concrete with metakaolin, lime powder, and A-fine
+Ahmed et al., 2026	10.1016/j.jobe.2026.116245	Cement and Concrete Composites.csv	Microstructure and mechanical performance evaluation of recycled concrete strengthened with hybrid basalt-polypropylene fibers and SCMs
+Zhao et al., 2022	10.1016/j.conbuildmat.2022.129267	Cement and Concrete Composites.csv	Experimental study on mechanical behavior of steel fiber reinforced geopolymeric recycled aggregate concrete
+Lu et al., 2025	10.1016/j.conbuildmat.2025.144748	Cement and Concrete Composites.csv	Interface bonding mechanism and strength evolution of magnesium potassium phosphate recycled concrete under long-term seawater immersion
+Miao et al., 2024	10.1016/j.cscm.2024.e03708	Cement and Concrete Composites.csv	Intelligent prediction of comprehensive mechanical properties of recycled aggregate concrete with supplementary cementitious materials using hybrid machine learning algorithms
+Dai et al., 2024	10.1016/j.jobe.2024.111157	Cement and Concrete Composites.csv	Study on the mechanical property and durability of alkali-activated seawater and sea sand recycled aggregate concrete
+Li et al., 2024	10.1007/s44242-024-00058-2	Cement and Concrete Composites.csv	Axial compressive performance of low-carbon high-strength recycled aggregate concrete
+Htet et al., 2022	10.1016/j.conbuildmat.2022.129016	Cement and Concrete Composites.csv	Physical and mechanical properties of quaternary blended concrete with recycled coarse aggregates and crushed waste glass
+Al-Waked et al., 2022b	10.1016/j.jobe.2022.105047	Cement and Concrete Composites.csv	Enhancement of mechanical properties of concrete with treated demolition waste aggregate
+Ma et al., 2025	10.3390/buildings15101723	Cement and Concrete Composites.csv	Experimental Investigation on the Mechanical Properties of Geopolymer Recycled Aggregate Concrete Reinforced with Steel-Polypropylene Hybrid Fiber
+Bai et al., 2022b	10.1016/j.mtcomm.2022.103444	Cement and Concrete Composites.csv	Study on compressive mechanical properties of recycled aggregate concrete with silica fume at different strain rates
+Lin et al., 2022	10.1016/j.conbuildmat.2022.128585	Cement and Concrete Composites.csv	A study on properties, static and dynamic elastic modulus of recycled concrete under the influence of modified fly ash
+Nath et al., 2024	10.1108/IJBPA-07-2021-0102	Cement and Concrete Composites.csv	Various recycled steel fiber effect on mechanical properties of recycled aggregate concrete
+Zheng and Deng, 2024	10.1016/j.conbuildmat.2023.134533	Cement and Concrete Composites.csv	Mechanical and fracture properties of slag/steel slag-based geopolymer fully recycled aggregate concrete
+Ashraf, Idrees, & Akbar, 2023	10.1016/j.jobe.2023.105892	Cement and Concrete Composites.csv	Performance of silica fume slurry treated recycled aggregate concrete reinforced with carbon fibers
+Ahmad et al., 2022	10.3390/app12020554	Cement and Concrete Composites.csv	Experimental Research on Mechanical and Permeability Properties of Nylon Fiber Reinforced Recycled Aggregate Concrete with Mineral Admixture
+Ali, Gulzar, & Raza, 2021	10.1016/j.conbuildmat.2021.122329	Cement and Concrete Composites.csv	Effect of sulfate activation of fly ash on mechanical and durability properties of recycled aggregate concrete
+Sasanipour, Aslani, & Taherinezhad, 2021	10.1016/j.conbuildmat.2020.121498	Cement and Concrete Composites.csv	Chloride ion permeability improvement of recycled aggregate concrete using pretreated recycled aggregates by silica fume slurry
+Wu, Ren, & Zhang, 2022	10.1080/19648189.2021.1963842	Cement and Concrete Composites.csv	Compressive behavior and freeze-thaw durability of concrete after exposure to high temperature
+Surya, Rao, & Lakshmy, 2015	10.14359/51687853	Cement and Concrete Composites.csv	Mechanical, durability, and time-dependent properties of recycled aggregate concrete with fly ash
+Yu et al., 2026	10.3390/buildings16040810	Cement and Concrete Composites.csv	Experimental Study on Compressive Strength and Chloride Permeability Improvement of Recycled Aggregate Concrete Modified by Glazed Hollow Beads, Fly Ash, and Fiber Composites
+Corral-Higuera et al., 2011	10.1016/s1452-3981(23)15047-4	Cement and Concrete Composites.csv	Chloride ion penetrability and corrosion behavior of steel in concrete with sustainability characteristics
+Wu et al., 2014	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Permeability and prediction of free chloride ion in recycled aggregate concrete with fly ash
+Dabbour et al., 2025b	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Innovative Approaches to Improve the Mechanical and Durability Properties of Recycled Aggregate Concrete
+Jamil et al., 2025	10.3390/buildings15020201	Cement and Concrete Composites.csv	Investigating the Mechanical and Durability Properties of Carbonated Recycled Aggregate Concrete and Its Performance with SCMs
+Pandey and Rajhans, 2026	10.1080/19648189.2026.2652404	Cement and Concrete Composites.csv	Durability enhancement of recycled aggregate concrete through combined use of quaternary blend and surface treatments
+Majhi and Nayak, 2019	10.1016/j.conbuildmat.2019.04.017	Cement and Concrete Composites.csv	Bond, durability and microstructural characteristics of ground granulated blast furnace slag based recycled aggregate concrete
+Wang et al., 2022	10.1016/j.jclepro.2022.133322	Cement and Concrete Composites.csv	Effect of recycled aggregate and supplementary cementitious material on mechanical properties and chloride permeability of concrete
+Guo et al., 2026c	10.1080/19648189.2026.2647990	Cement and Concrete Composites.csv	Freeze-thaw resistance and carbon sequestration capacity of recycled aggregate concrete incorporating carbide slag slurry pre-immersed and carbonation-cured aggregates
+Chadha et al., 2024	10.1007/s40996-024-01368-y	Cement and Concrete Composites.csv	Enhancing Sustainable Concrete: A Study on Mechanical Properties and Durability of Concrete with Treated Recycled Aggregates and Marble Dust
+Ali et al., 2021	10.1016/j.resconrec.2021.105444	Cement and Concrete Composites.csv	Synergistic effects of fly ash and hooked steel fibers on strength and durability properties of high strength recycled aggregate concrete
+Sasanipour, Aslani, & Taherinezhad, 2022	10.3390/ma15248874	Cement and Concrete Composites.csv	Deicer Salt-Scaling Resistance of Concrete Using Recycled Concrete Aggregates Pretreated by Silica Fume Slurry
+Miguel, de, & Silva, 2023	10.1016/j.conbuildmat.2023.132415	Cement and Concrete Composites.csv	Durability-related performance of recycled aggregate concrete containing alkali-activated municipal solid waste incinerator bottom ash
+Tejas and Pasla, 2023	10.1016/j.conbuildmat.2023.131620	Cement and Concrete Composites.csv	Assessment of mechanical and durability properties of composite cement-based recycled aggregate concrete
+Arredondo-Rea et al., 2012	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Carbonation rate and reinforcing steel corrosion of concretes with recycled concrete aggregates and supplementary cementing materials
+Kumar and Singh, 2026	10.1080/19648189.2025.2604291	Cement and Concrete Composites.csv	Chloride and carbonation resistance of iron slag-recycled aggregates concrete with statistical and grey analysis
+Li et al., 2025b	10.1016/j.conbuildmat.2025.142685	Cement and Concrete Composites.csv	Synergistic enhancement of sulfate resistance in recycled aggregate concrete through multi-pathway blocking via carbonation treatment and fly ash incorporation
+Pandey and Rajhans, 2023	10.1016/j.matpr.2023.03.686	Cement and Concrete Composites.csv	Durability assessment of quaternary blended recycled aggregate concrete under chloride environment
+Sujatha and Murty, 2023	10.13189/cea.2023.110337	Cement and Concrete Composites.csv	Experimental Investigation on Durability Study of Portland Slag Concrete with Influence of High-Volume Recycled Aggregate
+Assas, 2016	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Durability of green concrete with ternary cementitious system containing recycled aggregate concrete and tire rubber wastes
+Yildirim et al., 2026	10.3390/ma19122619	Cement and Concrete Composites.csv	Valorization of Construction and Demolition Wastes and Industrial By-Products in Sustainable Concrete: Comparative Mechanical Performance of Slag Slurry-Treated Recycled Aggregate Concretes
+Singh and Rajhans, 2023	10.1016/j.conbuildmat.2023.132032	Cement and Concrete Composites.csv	Experimental investigation and SVR model to predict the mechanical properties of RAC by enhancing the characteristic of RCA using surface treatment method along with modified mixing approach
+Abd, Mohamed, & Awad, 2012	10.1016/j.conbuildmat.2012.04.013	Cement and Concrete Composites.csv	Influence of self-healing, mixing method and adding silica fume on mechanical properties of recycled aggregates concrete
+Chand, Kumar, & Ram, 2022	10.1016/j.clet.2022.100528	Cement and Concrete Composites.csv	Comparative study of metakaolin, pumice powder and silica fume in producing treated sustainable recycled coarse aggregate concrete by adopting two-stage mixing
+Vengadesh, Ramasamy, & Kandasamy, 2024	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	ENHANCING THE QUALITY OF RECYCLED AGGREGATE BY SURFACE TREATMENT TECHNIQUES FOR SUSTAINABLE CONSTRUCTION
+Saravanakumar, Abhiram, & Manoj, 2016	10.1016/j.conbuildmat.2016.02.064	Cement and Concrete Composites.csv	Properties of treated recycled aggregates and its influence on concrete strength characteristics
+Yue et al., 2026	10.1007/s12649-026-03588-x	Cement and Concrete Composites.csv	Capillary Water Absorption Properties of Alkali-Activated Biomass Ash/Blast Furnace Slag Recycled Concrete
+Wan et al., 2026	10.1016/j.conbuildmat.2026.145966	Cement and Concrete Composites.csv	Microstructure and mechanical properties of recycled aggregate concrete treated with vacuum absorption of silica fume slurry
+Gao, Cui, & Li, 2025	10.1016/j.conbuildmat.2025.143983	Cement and Concrete Composites.csv	Failure characteristics and damage evolution mechanisms of different surface-coating modified recycled concretes based on the AE-DIC technique
+Dabbour et al., 2025a	10.18280/rcma.350502	Cement and Concrete Composites.csv	Synergistic Impact of Supplementary Cementitious Materials and Steel Fiber on the Performance of Treated Recycled Aggregate Concrete
+Amalorpavam and Thamilselvi, 2025	[DOI not provided in supplied CSV]	Cement and Concrete Composites.csv	Performance enhancement of recycled aggregate concrete using treated construction and demolition waste and cashew nutshell ash
+Ozturk and Ozyurt, 2023	10.1016/j.conbuildmat.2023.133870	Cement and Concrete Composites.csv	Implementation of two-stage mixing approach to improve the performance of fiber reinforced concrete for sustainable construction
+Al-Naghi et al., 2025d	10.1038/s41598-025-25592-2	Cement and Concrete Composites.csv	Experimental and machine learning prediction of compressive strength of chemically activated RHA based RAC using SHAP and PDP analysis
+Amiri and Hatami, 2022	10.1016/j.conbuildmat.2022.126839	Cement and Concrete Composites.csv	Prediction of mechanical and durability characteristics of concrete including slag and recycled aggregate concrete with artificial neural networks (ANNs)
+Wang et al., 2024b	10.1016/j.jclepro.2024.141045	Cement and Concrete Composites.csv	Multi objective optimization of recycled aggregate concrete based on explainable machine learning
+Mohamad et al., 2021	10.3390/infrastructures6020017	Cement and Concrete Composites.csv	Recycled aggregates concrete compressive strength prediction using artificial neural networks (Anns)
+Pal, Ahmed, & Yazdani, 2025	10.1016/j.clema.2025.100323	Cement and Concrete Composites.csv	Data driven tensile strength prediction for fiber-reinforced rubberized recycled aggregate concrete using machine learning
+Arora, Singh, & Bhardwaj, 2019	10.1016/j.jobe.2019.100741	Cement and Concrete Composites.csv	Strength performance of recycled aggregate concretes containing mineral admixtures and their performance prediction through various modeling techniques
+Shubham et al., 2026	10.1038/s41598-026-51308-1	Cement and Concrete Composites.csv	A hybrid flower pollination algorithm–deep learning approach for strength prediction of sustainable recycled fine aggregate concrete with GUI-based implementation
+Zhang and Zhao, 2025	10.1016/j.cscm.2025.e05464	Cement and Concrete Composites.csv	Uncertainty-aware prediction of chloride resistance in recycled aggregate concrete exposed to marine conditions
+Hosseinzadeh, Dehestani, & Hosseinzadeh, 2023	10.1016/j.jobe.2023.107006	Cement and Concrete Composites.csv	Prediction of mechanical properties of recycled aggregate fly ash concrete employing machine learning algorithms
+Mohammadi et al., 2023	10.1016/j.jclepro.2023.136968	Cement and Concrete Composites.csv	Modeling the chloride migration of recycled aggregate concrete using ensemble learners for sustainable building construction
+Golafshani et al., 2024	10.1016/j.istruc.2024.106143	Cement and Concrete Composites.csv	A framework for low-carbon mix design of recycled aggregate concrete with supplementary cementitious materials using machine learning and optimization algorithms
+Topçu and Saridemir, 2008	10.1016/j.commatsci.2007.06.011	Cement and Concrete Composites.csv	Prediction of mechanical properties of recycled aggregate concretes containing silica fume using artificial neural networks and fuzzy logic
+Sabău, Bompa, & Silva, 2021	10.1016/j.gsf.2021.101235	Cement and Concrete Composites.csv	Comparative carbon emission assessments of recycled and natural aggregate concrete: Environmental influence of cement content
+Kang et al., 2025	10.1016/j.mtcomm.2025.112531	Cement and Concrete Composites.csv	Development of green and economical recycled aggregate concrete through mineral admixtures and carbonated recycled coarse aggregate
+Bostanci, Limbachiya, & Kew, 2018	10.1016/j.jclepro.2018.04.090	Cement and Concrete Composites.csv	Use of recycled aggregates for low carbon and cost effective concrete construction
+Raza and Yuguang, 2026	10.1016/j.jobe.2026.117031	Cement and Concrete Composites.csv	From waste to carbon sink for sustainable construction: A scientometric review of carbon curing strategies for SCMs-based recycled aggregate concrete composites
+Orynbassarov, Barissov, & Hu, 2026	10.1061/JMCEE7.MTENG-22770	Cement and Concrete Composites.csv	Biochar-Modified Concrete with Lower Cement Contents and Recycled Aggregate: Engineering, Cost, and Environmental Study
+Corinaldesi and Moriconi, 2011	10.2495/SC120952	Cement and Concrete Composites.csv	Environmentally-friendly concretes for sustainable building
+Akbulut et al., 2025	10.1016/j.cscm.2025.e05133	Cement and Concrete Composites.csv	Toward sustainable construction: A critical review of recycled aggregate concrete properties and future opportunities
+Xing et al., 2022	10.1016/j.conbuildmat.2022.128712	Cement and Concrete Composites.csv	Effects of mix design and functional unit on life cycle assessment of recycled aggregate concrete: Evidence from CO2 concrete
+Horpibulsuk et al., 2026	10.1016/j.conbuildmat.2026.145291	Cement and Concrete Composites.csv	Fly ash and natural rubber latex modified recycled aggregate concrete as sustainable rigid pavement surface
+Hashim, Anaee, & Nasr, 2025	10.1016/j.scp.2025.101985	Cement and Concrete Composites.csv	Enhancing the sustainability, mechanical and durability properties of recycled aggregate concrete using calcium-rich waste glass powder as a supplementary cementitious material: An experimental study and environmental assessment
+Erdem and Blankson, 2014	10.1016/j.jhazmat.2013.11.040	Cement and Concrete Composites.csv	Environmental performance and mechanical analysis of concrete containing recycled asphalt pavement (RAP) and waste precast concrete as aggregate
+Abushanab and Vimonsatit, 2025	10.3390/buildings15071167	Cement and Concrete Composites.csv	Cost-Effectiveness of Reinforced Recycled Aggregate Concrete Structures with Fly Ash and Basalt Fibres Under Corrosion: A Life Cycle Cost Analysis
+Tošić et al., 2018	10.1016/j.conbuildmat.2018.05.002	Cement and Concrete Composites.csv	Long-term behaviour of reinforced beams made with natural or recycled aggregate concrete and high-volume fly ash concrete
+Goksu et al., 2019	10.12989/sem.2019.69.1.077	Cement and Concrete Composites.csv	Structural performance of recycled aggregates concrete sourced from low strength concrete
+Chalee, Cheewaket, & Jaturapitakkul, 2021	10.1186/s40069-021-00473-w	Cement and Concrete Composites.csv	Utilization of Recycled Aggregate Concrete for Marine Site Based on 7-Year Field Monitoring
+Tokala et al., 2026	10.1016/j.hybadv.2026.100742	Cement and Concrete Composites.csv	Development of hybrid recycled aggregate concrete for sustainable high-performance structural applications: Experimental evaluation and constitutive modelling
+Chen et al., 2024c	10.1007/s12649-024-02541-0	Cement and Concrete Composites.csv	Use of Nano-Silica as a Supplementary Cementitious Material in Recycled Aggregate Concrete: Hydration Characteristics, Mechanical Properties and Microstructure Assessment
+Trivedi et al., 2023	10.1016/j.conbuildmat.2023.133993	Cement and Concrete Composites.csv	Influence of multi-stage processing and mechano-chemical treatments on the hydration and microstructure properties of recycled aggregate concrete
+Bai et al., 2026	10.1007/s43452-026-01432-6	Cement and Concrete Composites.csv	Multi-scale analysis of microstructure and strength formation mechanism of recycled concrete: Considering the effects of slag admixture and aggregate type
+Pendokhare et al., 2024	10.3389/fmech.2024.1404116	KK Literature.csv	A comprehensive review of parametric optimization of electrical discharge machining processes using multi-criteria decision-making techniques
+Chakraborty et al., 2023	10.1007/s12597-023-00676-7	KK Literature.csv	A narrative review of multi-objective optimization on the basis of ratio analysis (MOORA) method in decision making
+Kalita et al., 2025a	10.1002/9781394242603	KK Literature.csv	Decision-Making for Sustainable Technological Innovation: Strategies and Applications in Industry 5.0
+Kalita et al., 2023	10.1007/s11831-022-09797-6	KK Literature.csv	Finite Element Modelling, Predictive Modelling and Optimization of Metal Inert Gas, Tungsten Inert Gas and Friction Stir Welding Processes: A Comprehensive Review
+Kalita K., Ganesh, & Balamurugan, 2024b	10.1002/9781394233953	KK Literature.csv	Metaheuristics for Machine Learning: Algorithms and Applications
+Kalita K., Haldar, & Chakraborty, 2022	10.1007/s11831-021-09699-z	KK Literature.csv	A Comprehensive Review on High-Fidelity and Metamodel-Based Optimization of Composite Laminates
+Kalita K., Ghadai, & Gao, 2020	10.4018/978-1-7998-7206-1	KK Literature.csv	Data-driven optimization of manufacturing processes
+Kalita K., Kumar, & Niranjanamurthy, 2026a	10.1002/9781394275519	KK Literature.csv	Industrial Internet of Things and Advanced Techniques for Sensor Data Aggregation and Fusion
+Kumar et al., 2026	10.1038/s41598-025-33417-5	KK Literature.csv	Machine learning models based wear performance prediction of AZ31/TiC composites
+Das et al., 2024a	10.1007/978-3-031-73321-5_17	KK Literature.csv	A Sustainable Renewable Energy Assessment Framework Using Novel Machine Learning Algorithm
+Kalita et al., 2024	10.17973/MMSJ.2024_12_2024124	KK Literature.csv	ENHANCING WELDING QUALITY THROUGH PREDICTIVE MODELLING — INSIGHTS FROM MACHINE LEARNING TECHNIQUES
+Anbarasu et al., 2026	10.1016/j.seta.2025.104759	Deiv Literature.csv	A comprehensive review on pioneering sustainable biotechnologies: Transforming waste biomass into high-value products for a circular bioeconomy and a zero-waste future
+Deivayanai et al., 2024	10.1016/j.jconhyd.2024.104449	Deiv Literature.csv	Innovations in plastic remediation: Catalytic degradation and machine learning for sustainable solutions
+Deivayanai et al., 2025	10.1016/j.rineng.2025.108289	Deiv Literature.csv	Fused deposition modeling of functional nanohybrids: a transformative approach to sustainable water purification
+Thanigaivel et al., 2026	10.1016/j.matchemphys.2025.131495	Deiv Literature.csv	Advances in sustainable hydrogen production from ammonia using thermochemical methods: Applications, challenges, and techno-economic analysis
+Deivayanai et al., 2025b	10.1007/s13204-025-03084-z	Deiv Literature.csv	Artificial neural network modeling for adsorption of Congo red and methylene blue dye removal using pineapple waste-mediated magnetic nanoparticles
+Thamarai et al., 2025b	10.1016/j.envres.2025.123060	Deiv Literature.csv	Integrating AI-based neural network modeling with experimental characterization for Cd(II) ion adsorption using Sargassum fusiforme biosorbent
+Deivayanai et al., 2025a	10.1007/s11696-025-03887-y	Deiv Literature.csv	Artificial neural network modeling of dye adsorption kinetics and thermodynamics with magnetic nanoparticle-activated carbon from Allium cepa peels
+Packiyam et al., 2025	10.1016/j.nxmate.2025.100619	Deiv Literature.csv	Green energy-compatible cadmium (II) biosorption from wastewater using Codium decorticatum: Environmental impact, adsorption dynamics, and neural network modeling
+Thamarai et al., 2025	10.1007/s40808-025-02350-x	Deiv Literature.csv	Modeling and optimization of cadmium (II) ion adsorption from aqueous solutions using mixed macroalgal biomass: kinetics and ANN insights
+Kamalesh et al., 2025	10.1016/j.chemosphere.2025.144670	Deiv Literature.csv	Artificial neural network and mathematical modeling for Congo red dye remediation using acid-activated mixed waste biomass
+Saravanan et al., 2024	10.1016/j.chemosphere.2024.141698	Deiv Literature.csv	Current strategies on bioremediation of personal care products and detergents: Sustainability and life cycle assessment
